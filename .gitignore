@@ -42,7 +42,6 @@ ENV/
 *.log
 
 # Uploads - keep directory but ignore contents
-backend/uploads/*
 !backend/uploads/.gitkeep
 
 # Frontend build
